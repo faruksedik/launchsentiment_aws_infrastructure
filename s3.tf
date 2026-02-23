@@ -11,17 +11,17 @@ resource "aws_s3_bucket" "data_lake" {
 
 resource "aws_s3_object" "raw_gz" {
   bucket = aws_s3_bucket.data_lake.id
-  key    = "raw/gz/"
+  key    = "raw_gz_files/"
 }
 
 
 resource "aws_s3_object" "extracted_parquet" {
   bucket = aws_s3_bucket.data_lake.id
-  key    = "extracted/parquet/"
+  key    = "extracted_parquet_files/"
 }
 
 
 resource "aws_s3_object" "processed_parquet" {
   bucket = aws_s3_bucket.data_lake.id
-  key    = "processed/parquet/"
+  key    = "processed_parquet_files/"
 }
